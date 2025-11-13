@@ -1,0 +1,92 @@
+*{
+margin: 0;
+padding: 0;
+}
+body{
+    margin-top: 70px;
+    font-family:Arial, Helvetica, sans-serif;
+    background: #333;
+    color: white;
+}
+
+#WeightConverter{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    width: 75vw;
+    height: 35px;
+    border-radius: 5px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.text-center{
+    text-align: center;
+    width: 100vw;
+    font-size: 2.5rem;
+    font-weight: 100;
+    margin-bottom: 7px;
+    
+}
+.form-group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.form-group input{
+    width: 75vw;
+    height: 35px;
+    border-radius: 5px;
+}
+.form-group input::placeholder{
+    padding: 15px;
+    margin-left: 10px;
+}
+
+/* .form-group input::content{
+    padding: 25px;
+    margin-left: 10px;
+
+} */
+
+
+#output{
+    margin: 0 auto;
+    width: 75vw;
+}
+
+.card-block{
+    width: 100%;
+    /* margin-left: 25px; */
+    padding-block: 10px;
+    font-weight: lighter;
+    box-shadow: 0 0 1px;
+}
+
+.card-block h4{
+    padding-left: 5px;
+}
+
+.card{
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.card:nth-child(1){
+    background-color: blue;
+
+}
+.card:nth-child(2){
+    background: rgb(31, 168, 31);
+
+}
+
+.card:nth-child(3){
+    background-color: red;
+}

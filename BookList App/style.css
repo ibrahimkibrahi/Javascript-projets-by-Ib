@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    text-align: center;
+    margin-block: 15px;
+    font-weight: lighter;
+}
+
+header h1 span{
+    color: rgb(113, 113, 240);
+}
+.form-input{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 80vw;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+}
+.title label{
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+.title input{
+    height: 25px;
+    margin-bottom: 8px;
+    box-shadow: 0px 0px 5px rgb(207, 202, 202);
+    border: none;
+}
+.author{
+    display: flex;
+    flex-direction: column;
+}
+.author label{
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+.author input{
+    height: 25px;
+    margin-bottom: 8px;
+    box-shadow: 0px 0px 5px rgb(207, 202, 202);
+    border: none;
+}
+.isbn{
+    display: flex;
+    flex-direction: column;
+}
+.isbn label{
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+.isbn input{
+    height: 25px;
+    margin-bottom: 8px;
+    box-shadow: 0px 0px 5px rgb(207, 202, 202);
+    border: none;
+}
+#btn-start{
+    display: flex;
+    margin: auto;
+    width: 80vw;
+    height: 30px;
+    color: white;
+    margin-block: 10px;
+    background-color: rgb(146, 146, 231);
+    border: none;
+    box-shadow: 0px 0px 3px rgb(146, 146, 231);
+}
+.list-title{
+    /* display: flex; */
+    width: 80vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* Adjust the width proportions */
+    gap: 10px; /* Optional spacing between items */
+    padding: 20px;
+    background-color: #f0f0f0;
+    margin: auto;
+    margin-top: 20px;
+    box-shadow: 0 0 3px rgb(199, 197, 197);
+    border: none;
+    padding-block: 10px;
+    font-size: .8rem;
+}
+.isbn-list{
+    /* padding-right: 30px; */
+}
+.title-list{
+    padding: 5px;
+    margin: 7.5px;
+}
+
+/* The list style */
+.list{
+     display: grid;
+    width: 80vw;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin: auto;
+    border: none;
+    margin-bottom: 20px;
+    padding: 20px;
+    padding-block: 10px;
+    font-size: .8rem;
+   
+}
+
+.add-task{
+    display: flex;
+    flex-direction: column;
+    /* margin-right: 20px; */
+}
+
+.cancleBtn{
+    display: flex;
+    flex-direction: column;
+    /* margin-left:10px ; */
+}

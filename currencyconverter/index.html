@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>currency converter</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>Currency converter</header>
+      <form action="#">
+        <div class="amount">
+          <p>Enter Amount</p>
+          <input type="text" value="1" id="amount-input" />
+        </div>
+        <div class="drop-list">
+          <!-- the FROM drop down -->
+          <div class="from">
+            <p>From</p>
+            <div class="select-box1 select-box">
+              <img src="https://flagsapi.com/US/flat/64.png" alt="flag" />
+              <select></select>
+            </div>
+          </div>
+          <!-- icon of the converter -->
+          <div class="icon"><i class="fas fa-exchange-alt"></i></div>
+          <!-- the TO drop down -->
+          <div class="to">
+            <p>To</p>
+            <div class="select-box2 select-box">
+              <img src="https://flagsapi.com/NG/flat/64.png" alt="flag" />
+              <select></select>
+            </div>
+          </div>
+        </div>
+        <div class="exchange-rate">Getting exchange Rate ....</div>
+        <button>Get Exchange Rate</button>
+      </form>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
